@@ -1,0 +1,2643 @@
+[
+  {
+    "name": "direct",
+    "dest": "weixin.qq.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "api.mch.weixin.qq.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "tenpay.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "openapi.alipay.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "taobao.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "tmall.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "iesdouyin.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "amemv.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "douyinpay.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "douyinvod.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "doubao.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "doubaocdn.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "toutiao.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "ibank.abchina.com.cn",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "m.icbc.com.cn",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "ebsnew.boc.cn",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "accounts.ccb.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "www.cmbchina.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "www.bankcomm.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "pbank.psbc.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "www.cib.com.cn",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "open.95516.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "unionpay.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "jd.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "yangkeduo.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "meituan.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "ele.me",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "bilibili.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "xiaohongshu.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "weibo.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "amap.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "map.baidu.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "e.189.cn",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "10086.cn",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "cmpassport.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "10010.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "etax.chinatax.gov.cn",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "gjzwfw.www.gov.cn",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "cos.ap-guangzhou.myqcloud.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "id6.me",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "open.snssdk.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "aweme.snssdk.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "s3.pstatp.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "pic.bankofchina.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "open.e.189.cn",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "alipayobjects.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "wxgateway.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "toutiaovod.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "jdpaydns.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "pddpic.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "elemecdn.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "bilivideo.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "xhscdn.net",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "wbimg.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "oss-cn-hangzhou.aliyuncs.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "ecs.cn-hangzhou.aliyuncs.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "gw.alicdn.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "direct",
+    "dest": "img.alicdn.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "chatgpt.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "api.openai.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "auth.openai.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "ws.chatgpt.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "claude.ai",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "gemini.google.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "drive.google.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "accounts.google.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "github.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "raw.githubusercontent.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "x.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "telegram.org",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "youtube.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "instagram.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "facebook.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "whatsapp.net",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "tiktok.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "copilot.microsoft.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "copilot.bing.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "aka.ms",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "google.cn",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "g.cn",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "googleapis.cn",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "copilotprodattachments.blob.core.windows.net",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "graph.microsoft.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "login.microsoftonline.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "githubassets.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "ghcr.io",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "files.oaiusercontent.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "cdn.workos.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "rum.browser-intake-datadoghq.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "tiktokcdn.com.akamaized.net",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "p16-tiktok-dm-sticker-sign-sg.ibyteimg.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "claudeusercontent.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "perplexity.ai",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "pplx-res.cloudinary.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "grok.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "mistral.ai",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "fbsbx.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "fbcdn.net",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "ig.me",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "wa.me",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "googlevideo.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "gstatic.cn",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "ggpht.cn",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "crashlytics.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "proxy",
+    "dest": "googledrive.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "apple-relay.akamaized.net",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.apple-relay.akamaized.net",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "apple-relay.apple.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.apple-relay.apple.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "apple-relay.cloudflare.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.apple-relay.cloudflare.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "apple-relay.fastly-edge.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.apple-relay.fastly-edge.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "apple-relay.mask.apple-dns.net",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.apple-relay.mask.apple-dns.net",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "cp4.cloudflare.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "gateway.icloud.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "probe.icloud.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "mask-api.icloud.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "gspe35-ssl.ls.apple.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "gspe1-ssl.ls.apple.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "p40-acsegateway.icloud.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "siri.apple.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.siri.apple.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "smoot.apple.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.smoot.apple.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "guzzoni.apple.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "api-siri-prod.apple.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "humb.apple.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "oaistatic.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.oaistatic.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "openai.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.openai.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "chatgpt.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.chatgpt.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "oaiusercontent.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.oaiusercontent.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "api.statsig.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "browser-intake-datadoghq.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "chat.openai.com.cdn.cloudflare.net",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "o33249.ingest.sentry.io",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "openai-api.arkoselabs.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "openaicomproductionae4b.blob.core.windows.net",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "production-openaicom-storage.azureedge.net",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "static.cloudflareinsights.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-keyword-synthetic",
+    "dest": "openaicom-api-fixture.example",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN-KEYWORD"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "algolia.net",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.algolia.net",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "auth0.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.auth0.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "cdn.cloudflare.net",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.cdn.cloudflare.net",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "challenges.cloudflare.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.challenges.cloudflare.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "chatgpt.livekit.cloud",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.chatgpt.livekit.cloud",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "client-api.arkoselabs.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.client-api.arkoselabs.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "events.statsigapi.net",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.events.statsigapi.net",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "featuregates.org",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.featuregates.org",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "host.livekit.cloud",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.host.livekit.cloud",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "identrust.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.identrust.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "intercom.io",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.intercom.io",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "intercomcdn.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.intercomcdn.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "launchdarkly.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.launchdarkly.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "observeit.net",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.observeit.net",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "openaiapi-site.azureedge.net",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.openaiapi-site.azureedge.net",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "openaicom.imgix.net",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.openaicom.imgix.net",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "poe.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.poe.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "segment.io",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.segment.io",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "sentry.io",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.sentry.io",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "stripe.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.stripe.com",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-host",
+    "dest": "turn.livekit.cloud",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-suffix-child",
+    "dest": "fixture.turn.livekit.cloud",
+    "policy": "PROXY",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "baseline-voice-IP",
+    "dest": "24.199.123.28",
+    "policy": "PROXY",
+    "kinds": [
+      "IP-CIDR",
+      "IP-CIDR6"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 64512
+  },
+  {
+    "name": "baseline-voice-IP",
+    "dest": "45.76.214.191",
+    "policy": "PROXY",
+    "kinds": [
+      "IP-CIDR",
+      "IP-CIDR6"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 64512
+  },
+  {
+    "name": "baseline-voice-IP",
+    "dest": "64.23.132.171",
+    "policy": "PROXY",
+    "kinds": [
+      "IP-CIDR",
+      "IP-CIDR6"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 64512
+  },
+  {
+    "name": "baseline-voice-IP",
+    "dest": "143.198.200.27",
+    "policy": "PROXY",
+    "kinds": [
+      "IP-CIDR",
+      "IP-CIDR6"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 64512
+  },
+  {
+    "name": "baseline-voice-IP",
+    "dest": "159.89.204.203",
+    "policy": "PROXY",
+    "kinds": [
+      "IP-CIDR",
+      "IP-CIDR6"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 64512
+  },
+  {
+    "name": "synthetic-substring-CN",
+    "dest": "unrelated-aka.example",
+    "policy": "DIRECT",
+    "kinds": [
+      "GEOIP"
+    ],
+    "resolved": "198.18.12.34",
+    "country": "CN",
+    "asn": 64512
+  },
+  {
+    "name": "synthetic-substring-CN",
+    "dest": "unrelated-google.example",
+    "policy": "DIRECT",
+    "kinds": [
+      "GEOIP"
+    ],
+    "resolved": "198.18.12.34",
+    "country": "CN",
+    "asn": 64512
+  },
+  {
+    "name": "synthetic-substring-CN",
+    "dest": "unrelated-facebook.example",
+    "policy": "DIRECT",
+    "kinds": [
+      "GEOIP"
+    ],
+    "resolved": "198.18.12.34",
+    "country": "CN",
+    "asn": 64512
+  },
+  {
+    "name": "synthetic-substring-CN",
+    "dest": "unrelated-youtube.example",
+    "policy": "DIRECT",
+    "kinds": [
+      "GEOIP"
+    ],
+    "resolved": "198.18.12.34",
+    "country": "CN",
+    "asn": 64512
+  },
+  {
+    "name": "synthetic-substring-CN",
+    "dest": "unrelated-twitter.example",
+    "policy": "DIRECT",
+    "kinds": [
+      "GEOIP"
+    ],
+    "resolved": "198.18.12.34",
+    "country": "CN",
+    "asn": 64512
+  },
+  {
+    "name": "synthetic-substring-CN",
+    "dest": "unrelated-gmail.example",
+    "policy": "DIRECT",
+    "kinds": [
+      "GEOIP"
+    ],
+    "resolved": "198.18.12.34",
+    "country": "CN",
+    "asn": 64512
+  },
+  {
+    "name": "synthetic-substring-CN",
+    "dest": "unrelated-blogspot.example",
+    "policy": "DIRECT",
+    "kinds": [
+      "GEOIP"
+    ],
+    "resolved": "198.18.12.34",
+    "country": "CN",
+    "asn": 64512
+  },
+  {
+    "name": "synthetic-substring-CN",
+    "dest": "unrelated-instagram.example",
+    "policy": "DIRECT",
+    "kinds": [
+      "GEOIP"
+    ],
+    "resolved": "198.18.12.34",
+    "country": "CN",
+    "asn": 64512
+  },
+  {
+    "name": "synthetic-substring-CN",
+    "dest": "unrelated-pixiv.example",
+    "policy": "DIRECT",
+    "kinds": [
+      "GEOIP"
+    ],
+    "resolved": "198.18.12.34",
+    "country": "CN",
+    "asn": 64512
+  },
+  {
+    "name": "synthetic-non-CN",
+    "dest": "qq.com.example",
+    "policy": "PROXY",
+    "kinds": [
+      "FINAL"
+    ],
+    "resolved": "198.18.12.34",
+    "country": "US",
+    "asn": 64512
+  },
+  {
+    "name": "synthetic-non-CN",
+    "dest": "notqq.com",
+    "policy": "PROXY",
+    "kinds": [
+      "FINAL"
+    ],
+    "resolved": "198.18.12.34",
+    "country": "US",
+    "asn": 64512
+  },
+  {
+    "name": "synthetic-non-CN",
+    "dest": "foreign.example",
+    "policy": "PROXY",
+    "kinds": [
+      "FINAL"
+    ],
+    "resolved": "198.18.12.34",
+    "country": "US",
+    "asn": 64512
+  },
+  {
+    "name": "synthetic-foreign-COS",
+    "dest": "fixture.cos.ap-singapore.myqcloud.com",
+    "policy": "PROXY",
+    "kinds": [
+      "FINAL"
+    ],
+    "resolved": "198.18.12.34",
+    "country": "SG",
+    "asn": 64512
+  },
+  {
+    "name": "synthetic-other-Akamai-CN",
+    "dest": "fixture.akamaized.net",
+    "policy": "DIRECT",
+    "kinds": [
+      "GEOIP"
+    ],
+    "resolved": "198.18.12.34",
+    "country": "CN",
+    "asn": 64512
+  },
+  {
+    "name": "synthetic-other-Akamai-non-CN",
+    "dest": "fixture.akadns.net",
+    "policy": "PROXY",
+    "kinds": [
+      "FINAL"
+    ],
+    "resolved": "198.18.12.34",
+    "country": "US",
+    "asn": 64512
+  },
+  {
+    "name": "preserved-historical-CDN",
+    "dest": "file-igamecj.akamaized.net",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "known-domestic-before-legacy-keyword",
+    "dest": "openaicom-api-fixture.qq.com",
+    "policy": "DIRECT",
+    "kinds": [
+      "DOMAIN",
+      "DOMAIN-SUFFIX"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "synthetic-HK-COS-non-CN",
+    "dest": "testbucket.cos.ap-hongkong.myqcloud.com",
+    "policy": "PROXY",
+    "kinds": [
+      "FINAL"
+    ],
+    "resolved": "198.18.12.34",
+    "country": "HK",
+    "asn": 64512
+  },
+  {
+    "name": "OpenAI-voice-2026-12-05",
+    "dest": "102.37.57.54",
+    "policy": "PROXY",
+    "kinds": [
+      "IP-CIDR"
+    ],
+    "resolved": "",
+    "country": "CN",
+    "asn": 64512
+  },
+  {
+    "name": "Telegram-IPv4",
+    "dest": "149.154.167.50",
+    "policy": "PROXY",
+    "kinds": [
+      "IP-CIDR"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 64512
+  },
+  {
+    "name": "LAN-Rule-if-captured",
+    "dest": "192.168.7.1",
+    "policy": "DIRECT",
+    "kinds": [
+      "IP-CIDR"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 64512
+  },
+  {
+    "name": "unknown-DNS/GeoIP",
+    "dest": "unknown.example",
+    "policy": "UNKNOWN",
+    "kinds": [
+      "IP-CIDR",
+      "IP-ASN",
+      "GEOIP",
+      "IP-CIDR6"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "unknown-GeoIP/ASN",
+    "dest": "198.18.12.34",
+    "policy": "UNKNOWN",
+    "kinds": [
+      "GEOIP",
+      "IP-ASN"
+    ],
+    "resolved": "",
+    "country": "",
+    "asn": 0
+  },
+  {
+    "name": "Telegram-v6-explicit-type",
+    "dest": "2001:b28:f23d::1",
+    "policy": "PROXY",
+    "kinds": [
+      "IP-CIDR6"
+    ],
+    "resolved": "",
+    "country": "CN",
+    "asn": 64512
+  },
+  {
+    "name": "Telegram-v6-explicit-type",
+    "dest": "2001:b28:f23f::1",
+    "policy": "PROXY",
+    "kinds": [
+      "IP-CIDR6"
+    ],
+    "resolved": "",
+    "country": "CN",
+    "asn": 64512
+  },
+  {
+    "name": "Telegram-v6-explicit-type",
+    "dest": "2001:67c:4e8::1",
+    "policy": "PROXY",
+    "kinds": [
+      "IP-CIDR6"
+    ],
+    "resolved": "",
+    "country": "CN",
+    "asn": 64512
+  },
+  {
+    "name": "Telegram-v6-explicit-type",
+    "dest": "2001:b28:f23c::1",
+    "policy": "PROXY",
+    "kinds": [
+      "IP-CIDR6"
+    ],
+    "resolved": "",
+    "country": "CN",
+    "asn": 64512
+  },
+  {
+    "name": "Telegram-v6-explicit-type",
+    "dest": "2a0a:f280::1",
+    "policy": "PROXY",
+    "kinds": [
+      "IP-CIDR6"
+    ],
+    "resolved": "",
+    "country": "CN",
+    "asn": 64512
+  }
+]

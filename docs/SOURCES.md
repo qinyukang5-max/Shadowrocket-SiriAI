@@ -1,6 +1,6 @@
 # 来源与授权（待核验）
 
-以下来源来自输入包的 Codex 审计与变更记录，本次未重新联网验证其内容、快照或许可证：
+以下来源由作者本人整理，本次未重新联网验证其内容、快照或许可证：
 
 - Apple 企业网络：https://support.apple.com/en-ie/101555
 - Apple 智能报告：https://security.apple.com/documentation/private-cloud-compute/appendix_appleintelligencereport

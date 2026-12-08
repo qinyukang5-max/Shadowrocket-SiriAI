@@ -1,4 +1,4 @@
-# 来源与授权（待核验）
+# 来源与授权
 
 以下来源由作者本人整理，本次未重新联网验证其内容、快照或许可证：
 
@@ -9,4 +9,4 @@
 - Telegram 地址：https://core.telegram.org/resources/cidr.txt
 - V2Fly 固定提交：https://github.com/v2fly/domain-list-community/commit/3b638b55da25c985a89e9e00fe124030dea87eab
 
-原始 CHANGELOG.md 含逐条新增来源，应在私下继续审查并建立完整公开归属清单。继承规则的最初来源尚不清楚。公开可访问不等于允许再分发；须核对每个来源的许可证及署名义务。暂不添加 LICENSE，不公开仓库。
+原始 CHANGELOG.md 含逐条新增来源，须继续核对并建立完整公开归属清单。继承规则的最初来源尚不清楚。公开可访问不等于允许再分发；须核对每个来源的许可证及署名义务。LICENSE 暂未添加。

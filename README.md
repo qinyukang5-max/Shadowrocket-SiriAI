@@ -2,7 +2,7 @@
 
 > 安全优先、隐私保护、独立运行。源于探索，归于分享。
 
-作者：KangShell | v1.0.0-rc.1（内部审核候选版，暂勿公开） | [English](README_EN.md)
+作者：KangShell | v1.0.0-rc.1 | [English](README_EN.md)
 
 本项目源于作者对 Apple Intelligence 与 Siri AI 的长期抓包分析、网络研究及实际使用经验，希望免费分享研究成果，让有相同需求的人少走弯路。
 

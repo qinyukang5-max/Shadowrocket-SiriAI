@@ -1,5 +1,14 @@
 # 更新记录
 
+## v1.1.1（2026-12-09，问题修复 / 测试版）
+- Siri AI 分流修复：分析全天 12,337 条网络连接日志，发现部分 Siri 动态 CDN 域名未被现有规则覆盖，可能命中 Apple CDN 默认直连规则，影响 Siri AI 连接稳定性。
+- 新增 4 条规则，规则数量由 1,413 条增加至 1,417 条：
+  - DOMAIN-KEYWORD,guzzoni-apple-com-,PROXY（动态 CDN 主机名匹配，避免被 aaplimg.com 直连覆盖）
+  - DOMAIN,mask.icloud.com,PROXY；DOMAIN,mask-h2.icloud.com,PROXY；DOMAIN,pong.icloud.com,PROXY（实验性：iCloud 中继/连通性 A/B 测试）
+- 保留原有 Siri AI 核心分流逻辑、普通 Apple CDN 直连策略、ChatGPT 分流规则；DNS、IPv6、UDP 配置不变；不新增远程规则集、不引入 MITM、不绑定代理协议或节点服务商。
+- 已通过静态规则检查（离线校验 222/222 用例通过）与历史日志匹配测试；原始抓包日志不对外公开。
+- 已知问题：尚未完成长时间实际运行验证，暂不能确认 Siri AI 连接异常已彻底解决；后续持续关注动态 CDN、UDP 传输及网络连接稳定性。
+
 ## v1.0.0-rc.1
 - 基于 2026-12-07 作者本人优化的配置，保留 1413 条规则及所有生效行的原有顺序。
 - 仅调整三处注释：节点协议描述、内部维护引用、历史目的 IP 待复核标记。

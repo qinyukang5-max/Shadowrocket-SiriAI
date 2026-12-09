@@ -2,7 +2,7 @@
 
 Security first, privacy focused, independently maintained. From exploration to sharing.
 
-Author: KangShell | v1.0.0-rc.1
+Author: KangShell | v1.1.1
 
 Based on the author's packet analysis, network research and practical experience with Apple Intelligence and Siri AI. The goal is to share findings free of charge.
 
